@@ -1,38 +1,108 @@
 # Sanja Ruzic
 
-**AI Knowledge & Learning Systems | Search, RAG & LLM Evaluation | Technical Learning & Developer Education**
+**Technical Enablement & AI Learning | Troubleshooting, Search/RAG, Developer Education**
 
-I build systems that help people find, understand, practise, and apply complex technical knowledge.
+I build tools and learning experiences that help engineers understand complex technical problems, narrow them down systematically, and use AI without giving up judgement.
 
-My background combines 13+ years in technical support and application engineering with deep experience in Elasticsearch, search/retrieval, production diagnostics, observability, knowledge workflows, and technical problem solving.
+My background combines 13+ years in technical support and application engineering — including five years at Elastic — with hands-on work in AI-assisted development, search/retrieval, RAG, evaluation, observability, and knowledge workflows.
 
-I'm currently exploring how those capabilities can be applied to:
+The common thread across my work is **turning knowledge into capability**: helping people move from vague symptoms and copied answers toward evidence, diagnosis, practice, feedback, and independent problem-solving.
 
-- AI-powered knowledge and learning systems
-- RAG, hybrid retrieval, semantic search, and reranking
-- LLM evaluation, reliability, and guardrails
-- knowledge-to-learning pipelines
-- adaptive technical learning
-- conversational and voice-based learning
-- technical simulations and diagnostic reasoning
-- developer education and AI-assisted expert workflows
+## What I care about
 
-The common thread across my work is **measurable quality**: grounded answers, provenance, retrieval metrics, reproducible diagnostics, evaluation datasets, human review, and systems that help people build understanding rather than simply generate answers.
+I am particularly interested in helping engineers learn to:
 
-## Featured work
+- turn vague symptoms into reproducible technical problems
+- separate evidence from assumptions
+- form and test useful hypotheses
+- navigate unfamiliar systems and codebases
+- use documentation and knowledge bases as evidence, not recipes
+- recognise when a problem should be escalated
+- use AI coding tools while retaining technical understanding
+- verify AI-generated answers and implementations rather than trusting plausibility
 
-### 🧠 Lernapp — AI-assisted language learning
+I prefer AI systems that make evidence visible, measure quality, and keep humans in control where judgement matters.
+
+## Start here
+
+### 🧪 Support Reliability Lab — Troubleshooting as a learnable engineering skill
+
+A hands-on incident lab for practising diagnosis, observability, safe fixes, regression testing, and durable technical communication.
+
+The project turns recurring support situations into reproducible scenarios and follows a practical learning loop:
+
+**observe → hypothesise → test → fix → verify → explain**
+
+**What it demonstrates**
+
+- systematic debugging and incident reproduction
+- CI checks, regression tests, browser E2E tests, and performance smoke tests
+- OpenTelemetry-based observability and trace debugging
+- Docker-based local tooling
+- customer-facing runbooks and evidence-driven troubleshooting
+- AI coding workflows encoded as reusable Claude Code skills
+
+→ [support-reliability-lab](https://github.com/esterkane/support-reliability-lab)
+
+---
+
+### 🔎 Grounded RAG Assistant — Evidence-first AI over technical knowledge
+
+Production-shaped RAG system over technical documentation using Elasticsearch hybrid retrieval, reranking, citations, feedback, evaluation, and observability.
+
+The central question is not just *can the model answer?* but **does the system have enough evidence to justify an answer?**
+
+**What it demonstrates**
+
+- hybrid BM25 + vector retrieval and reranking
+- explicit insufficient-evidence behaviour
+- citation validation and human review
+- evaluation separated across retrieval, generation, and system behaviour
+- MCP tools over the same retrieval/generation core
+- FastAPI, PostgreSQL, Docker Compose, CI, unit/integration tests, and OpenTelemetry
+
+→ [grounded-rag-assistant](https://github.com/esterkane/grounded-rag-assistant)
+
+---
+
+### 🧩 KCS Control Plane — Knowledge quality with human-owned decisions
+
+Operational knowledge-quality system for finding likely duplicate or overlapping technical articles, clustering evidence, and supporting editorial review.
+
+The design principle is deliberate: **similarity is evidence, not a merge decision**. Two articles can look alike while representing different versions, environments, failure modes, or user intents. Automation surfaces candidates and evidence; reviewers retain ownership of the editorial decision.
+
+**What it demonstrates**
+
+- knowledge quality and semantic similarity
+- human-in-the-loop AI
+- evaluation against recorded human decisions
+- safe agent workflows and explicit feature gating
+- provenance, auditability, and knowledge governance
+- FastAPI + React/TypeScript + Elasticsearch
+
+→ [kcs-control-plane](https://github.com/esterkane/kcs-control-plane)
+
+---
+
+### 🎓 Elasticsearch Resilience Quiz — Technical learning through judgement
+
+Interactive technical quiz focused on engineering judgement across Elasticsearch, distributed systems, observability, and resilience.
+
+Each problem includes explanations and evidence from official documentation. The aim is to turn technical knowledge into active practice rather than passive documentation.
+
+→ [elasticsearch-resilience-quiz](https://github.com/esterkane/elasticsearch-resilience-quiz)
+
+---
+
+### 🧠 Lernapp — AI-assisted learning experiment
 
 Cross-platform learning application for German practice across TestDaF, workplace communication, and negotiation.
 
-It combines conversation and writing practice, personal learning materials, audio, vocabulary, saved progress, speech recognition, voice interaction, and AI-assisted feedback.
+I use it to explore:
 
-**What I'm exploring**
-
-- conversational AI for learning
-- voice and speech interfaces
-- personalised practice
-- learner progress
+- conversational and voice-based learning
+- personalised practice and learner progress
+- progressive feedback instead of answer dumping
 - local-first/private learning workflows
 - how AI can support practice without replacing the learner's own thinking
 
@@ -40,78 +110,27 @@ It combines conversation and writing practice, personal learning materials, audi
 
 ---
 
-### 🔎 Grounded RAG Assistant — Knowledge + Retrieval + Evaluation
+## Engineering practices demonstrated
 
-Production-shaped RAG system over technical documentation using Elasticsearch hybrid retrieval, reranking, citations, feedback, evaluation, and observability.
-
-**What it demonstrates**
-
-- grounded generation
-- measurable retrieval quality
-- provenance and citations
-- LLM observability
-- human review
-- insufficient-evidence handling
-
-This forms part of the knowledge infrastructure I want to apply to adaptive learning systems.
-
-→ [grounded-rag-assistant](https://github.com/esterkane/grounded-rag-assistant)
-
----
-
-### 🧩 KCS Control Plane — Knowledge Quality & Human/AI Review
-
-Operational knowledge-quality system for identifying duplicate and overlapping technical articles, clustering related knowledge, and supporting editorial review.
-
-**What it demonstrates**
-
-- knowledge quality
-- semantic similarity
-- human-in-the-loop AI
-- evaluation against human decisions
-- safe agent workflows
-- knowledge governance
-
-→ [kcs-control-plane](https://github.com/esterkane/kcs-control-plane)
-
----
-
-### 🎓 Elasticsearch Resilience Quiz — Technical Learning Experiment
-
-Interactive technical quiz focused on engineering judgement across Elasticsearch, distributed systems, observability, and resilience.
-
-Each problem includes explanations and evidence from official documentation.
-
-This is an early experiment in turning technical knowledge into active practice rather than passive documentation.
-
-→ [elasticsearch-resilience-quiz](https://github.com/esterkane/elasticsearch-resilience-quiz)
-
----
-
-### 📊 Elasticsearch Product Search Lab — Search Relevance & Evaluation
-
-E-commerce product search relevance lab with Elasticsearch mappings, deterministic ingestion, BM25 strategy comparison, relevance metrics, latency benchmarks, and local search quality gates.
-
-**What it demonstrates**
-
-- measurable search relevance
-- ranking comparison with Precision@5, MRR@10, and nDCG@10
-- ingestion quality and its effect on search
-- reproducible latency benchmarks and quality gates
-
-→ [elastic-product-search-lab](https://github.com/esterkane/elastic-product-search-lab)
-
----
+**Testing:** pytest, integration tests, regression tests, Playwright/browser E2E, smoke/performance tests  
+**Delivery:** GitHub Actions, lint/typecheck/build/test gates  
+**Runtime:** Docker and Docker Compose  
+**APIs:** FastAPI, HTTP integrations, structured errors, health checks  
+**Observability:** OpenTelemetry, structured logging, tracing, metrics  
+**Reliability:** explicit failure paths, fallbacks, reproducible scenarios, rollback-aware thinking  
+**AI engineering:** RAG evaluation, grounding, human review, MCP, agent workflows  
+**Search:** Elasticsearch, BM25, vector search, hybrid retrieval, reranking, relevance evaluation
 
 ## More search and retrieval work
 
+- [elastic-product-search-lab](https://github.com/esterkane/elastic-product-search-lab) — measurable search relevance with Precision@5, MRR@10, nDCG@10, and latency gates.
 - [elastic-search-policy-control-plane](https://github.com/esterkane/elastic-search-policy-control-plane) — deterministic search policies and explainable query execution.
 - [elastic-repo-inventory](https://github.com/esterkane/elastic-repo-inventory) — provenance-aware technical retrieval and version-aware search.
 - [elastic-ai-search-decision-lab](https://github.com/esterkane/elastic-ai-search-decision-lab) — documentation findability evaluated with practitioner questions and relevance metrics.
 
-## What I'm building next
+## What I am building toward
 
-I'm particularly interested in moving from:
+I am particularly interested in moving from:
 
 **documentation → retrieval → answers**
 
@@ -119,23 +138,17 @@ toward:
 
 **knowledge → diagnosis → practice → feedback → evaluation → mastery**
 
-Upcoming experiments include:
+My current focus is not building another chatbot. It is exploring how AI can help technical people practise diagnosis, receive useful feedback, and develop transferable problem-solving skills.
 
-- an AI troubleshooting simulator
+Areas I want to keep exploring:
+
+- AI troubleshooting simulations
 - adaptive technical tutoring with progressive hints
 - knowledge-to-learning pipelines
 - learner-state and misconception modelling
 - evaluation of AI tutoring quality
 - conversational simulation
 - small immersive/WebXR learning experiments
-
-## Core technologies
-
-**AI & retrieval:** RAG, hybrid search, semantic search, vector search, reranking, LLM evaluation, agents  
-**Search:** Elasticsearch, BM25, relevance evaluation, Precision@k, MRR, nDCG  
-**Engineering:** Python, FastAPI, TypeScript, Node.js, Docker  
-**Observability:** OpenTelemetry, structured logging, tracing, metrics  
-**Knowledge:** KCS, knowledge quality, deduplication, provenance, human review
 
 ## How I work
 
@@ -146,3 +159,4 @@ I prefer systems that:
 - measure quality instead of assuming it
 - keep humans in control where judgement matters
 - turn recurring problems into reusable knowledge and tools
+- help people become more independent rather than more dependent on the tool
